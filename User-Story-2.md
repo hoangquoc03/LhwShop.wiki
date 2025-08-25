@@ -73,7 +73,6 @@ View: Blade templates (products/index.blade.php).
 ###     <ul>
 ###         @foreach($products as $product)
 ###             <li>
-###                 <img src="{{ $product->image }}" width="100">
 ###                 <strong>{{ $product->name }}</strong> - {{ number_format($product->price) }} VND
 ###             </li>
 ###         @endforeach
