@@ -16,15 +16,50 @@
 
 Mã PHP được nhúng vào HTML bằng cặp thẻ
 
+### <?php
+###     echo "Xin chào, PHP!";
+### ?>
+
+Một số quy tắc quan trọng:
+
+* Mỗi lệnh kết thúc bằng dấu ;.
+
+* Biến trong PHP bắt đầu bằng ký hiệu $, phân biệt chữ hoa và chữ thường.
+
+PHP có thể kết hợp trực tiếp với HTML:
+
+### <!DOCTYPE html>
+### <html>
+### <head>
+###     <title>Ví dụ PHP</title>
+### </head>
+### <body>
+###     <h1><?php echo "Xin chào, PHP và HTML!"; ?></h1>
+### </body>
+### </html>
+
 ## 1.3 Cấu trúc điều khiển
 
 Rẽ nhánh: if, if...else, switch...case.
 
 Lặp: for, while, do...while, foreach.
+### <?php
+###     $diem = 8;
+###     if ($diem >= 5) {
+###         echo "Bạn đã đậu!";
+###     } else {
+###         echo "Bạn đã rớt!";
+###     }
+### ?>
 
 ## 1.4 Hàm 
 Hàm giúp tái sử dụng mã.
 Cú pháp:
+### function tenHam($thamSo1, $thamSo2, ...) {
+###     // khối lệnh
+###     return $giaTri;
+### }
+
 
 ## 1.5 Vai trò của PHP trong phát triển ứng dụng web
 
