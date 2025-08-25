@@ -81,14 +81,3 @@ Ví dụ:
 #### return view('products.index', compact('products'));
 #### }
 
-## 4. Ưu điểm khi áp dụng Laravel cho Web Bán Hàng
-
-Tổ chức theo MVC: dễ bảo trì, dễ mở rộng.
-
-Tái sử dụng kiến thức PHP cơ bản trong cách viết Blade, Controller.
-
-Hỗ trợ sẵn session, giỏ hàng, xác thực người dùng.
-
-Tích hợp dễ dàng với database (MySQL).
-
-Rất phù hợp để phát triển website bán hàng thực tế (điện thoại, laptop, phụ kiện…).
