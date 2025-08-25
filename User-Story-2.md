@@ -43,9 +43,44 @@ Controller: ProductController, CartController.
 
 View: Blade templates (products/index.blade.php).
 # Ghép nối kiến thức của User Story 1 với minh họa cụ thể từ Project vừa tạo
-🔹 Bước 1: Tạo route trong routes/web.php
-🔹 Bước 2: Tạo Controller
-🔹 Bước 3: Tạo View với Blade
+## 🔹 Bước 1: Tạo route trong routes/web.php
+
+### Route::get('/products', [ProductController::class, 'index']);
+
+## 🔹 Bước 2: Tạo Controller
+### <?php
+### namespace App\Http\Controllers;
+
+### use App\Models\Product;
+
+### class ProductController extends Controller
+### {
+###     public function index() {
+###         $products = Product::all();  // Lấy dữ liệu từ DB
+###         return view('products.index', compact('products'));
+###     }
+### }
+
+## 🔹 Bước 3: Tạo View với Blade
+
+### <!DOCTYPE html>
+### <html>
+### <head>
+###     <title>Danh sách sản phẩm</title>
+### </head>
+### <body>
+###     <h1>Điện thoại & Laptop</h1>
+###     <ul>
+###         @foreach($products as $product)
+###             <li>
+###                 <img src="{{ $product->image }}" width="100">
+###                 <strong>{{ $product->name }}</strong> - {{ number_format($product->price) }} VND
+###             </li>
+###         @endforeach
+###     </ul>
+### </body>
+### </html>
+
 
 ## Phân tích Project Framework 
 Laravel tổ chức project thành 3 phần chính:
