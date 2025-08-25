@@ -1,6 +1,6 @@
 # Chương 1:Giới  thiệu về PHP và Laravel
 
-**1.1 Giới thiệu PHP**
+## 1.1 Giới thiệu PHP
 
 * PHP (Hypertext Preprocessor) là ngôn ngữ lập trình kịch bản phía máy chủ, phổ biến trong phát triển web động.
 
@@ -12,32 +12,36 @@
 
 * Ứng dụng rộng rãi trong xây dựng website và hệ thống web.
 
-**1.2 Cú pháp PHP**
+## 1.2 Cú pháp PHP
 
 Mã PHP được nhúng vào HTML bằng cặp thẻ:
+
+
 <?php
     echo "Xin chào, PHP!";
 ?>
 
-**1.3 Cấu trúc điều khiển**
+## 1.3 Cấu trúc điều khiển
 
 Rẽ nhánh: if, if...else, switch...case.
 
 Lặp: for, while, do...while, foreach.
+
 <?php
     for ($i = 1; $i <= 5; $i++) {
         echo "Số: $i <br>";
     }
 ?>
 
-**1.4 Hàm **
+## 1.4 Hàm 
 Hàm giúp tái sử dụng mã.
 Cú pháp:
+
 function tenHam($thamSo) {
     return $giaTri;
 }
 
-**1.5 Vai trò của PHP trong phát triển ứng dụng web**
+## 1.5 Vai trò của PHP trong phát triển ứng dụng web
 
 * Xử lý logic và dữ liệu phía server.
 
