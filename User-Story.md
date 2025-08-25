@@ -14,12 +14,7 @@
 
 ## 1.2 Cú pháp PHP
 
-Mã PHP được nhúng vào HTML bằng cặp thẻ:
-
-
-<?php
-    echo "Xin chào, PHP!";
-?>
+Mã PHP được nhúng vào HTML bằng cặp thẻ
 
 ## 1.3 Cấu trúc điều khiển
 
@@ -27,19 +22,9 @@ Rẽ nhánh: if, if...else, switch...case.
 
 Lặp: for, while, do...while, foreach.
 
-<?php
-    for ($i = 1; $i <= 5; $i++) {
-        echo "Số: $i <br>";
-    }
-?>
-
 ## 1.4 Hàm 
 Hàm giúp tái sử dụng mã.
 Cú pháp:
-
-function tenHam($thamSo) {
-    return $giaTri;
-}
 
 ## 1.5 Vai trò của PHP trong phát triển ứng dụng web
 
