@@ -18,7 +18,7 @@ Cú pháp PHP → thay bằng Blade Template:
 
 
 (tương đương với 
-### <?php echo $product->name; ?>).
+### php echo $product->name; 
 
 Cấu trúc điều khiển → trong Blade:
 
