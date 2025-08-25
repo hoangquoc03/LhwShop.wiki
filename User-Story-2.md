@@ -1,7 +1,7 @@
 # Laravel framework Web (repo Project)
 ## Trong User Story 1, ta đã học:
 
-Cú pháp PHP: ### <?php echo "Xin chào"; ?>
+Cú pháp PHP: #### <?php echo "Xin chào"; ?>
 
 Cấu trúc điều khiển: if, for, foreach…
 
@@ -13,7 +13,7 @@ Khi áp dụng vào Project Laravel (web bán điện thoại & laptop):
 
 Cú pháp PHP → thay bằng Blade Template:
 
-### <h1>{{ $product->name }}</h1>
+#### <h1>{{ $product->name }}</h1>
 
 
 (tương đương với ### <?php echo $product->name; ?>).
