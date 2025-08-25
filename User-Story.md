@@ -1,4 +1,3 @@
-#PHP Programing
 # Chương 1:Giới  thiệu về PHP và Laravel
 
 **1.1 Giới thiệu PHP**
