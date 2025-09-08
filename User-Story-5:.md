@@ -12,3 +12,5 @@ Nếu muốn, tôi có thể viết thêm 2–3 phiên bản ngắn gọn khác 
 ##      Route::delete('/{id}', 'destroy')->name('destroy');
 ##      Route::post('/batch-delete', 'batchDelete')->name('batchDelete');
 ##  });
+<img width="1510" height="265" alt="image" src="https://github.com/user-attachments/assets/247dc321-5869-437b-800f-11e62d3b7c08" />
+
