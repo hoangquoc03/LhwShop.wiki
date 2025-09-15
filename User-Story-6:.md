@@ -86,4 +86,6 @@ class ShopCustomer extends Authenticatable
     protected $dateFormat = 'Y-m-d H:i:s';
 }
 ## Nhận xét:
-<img width="1175" height="891" alt="image" src="https://github.com/user-attachments/assets/7ddd3c7b-a301-4271-97fe-8b8818ac38f3" />
+
+<img width="1175" height="891" alt="image" src="https://github.com/user-attachments/assets/93ee7724-c56c-4283-9db5-274c7d6933e8" />
+
