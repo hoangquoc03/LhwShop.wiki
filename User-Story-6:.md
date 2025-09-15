@@ -36,8 +36,6 @@ Mô hình đa mô hình (Multi-model)
 
 Kết hợp nhiều cách lưu trữ: ví dụ ArangoDB (vừa document vừa graph).
 ## Code Model:
-<?php
-
 namespace App\Models;
 
 use Illuminate\Foundation\Auth\User as Authenticatable;
