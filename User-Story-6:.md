@@ -36,53 +36,53 @@ Mô hình đa mô hình (Multi-model)
 
 Kết hợp nhiều cách lưu trữ: ví dụ ArangoDB (vừa document vừa graph).
 ## Code Model:
-namespace App\Models;
+### namespace App\Models;
 
-use Illuminate\Foundation\Auth\User as Authenticatable;
-use App\Models\ShopOrder;
-use App\Models\ShopProductReview;
-use App\Models\ShopCustomerVoucher;
+### use Illuminate\Foundation\Auth\User as Authenticatable;
+### use App\Models\ShopOrder;
+### use App\Models\ShopProductReview;
+### use App\Models\ShopCustomerVoucher;
 
-class ShopCustomer extends Authenticatable
-{
-    protected $table = 'shop_customers';
-    protected $fillable = [
-        'username',
-        'last_name',
-        'first_name',
-        'gender',
-        'email',
-        'birthday',
-        'avatar',
-        'code',
-        'company',
-        'phone',
-        'billing_address',
-        'shipping_address',
-        'city',
-        'state',
-        'postal_code',
-        'country',
-        'remember_token',
-        'activate_code',
-        'status',
-        'created_at',
-        'updated_at',
-        'password'
-    ];
+### class ShopCustomer extends Authenticatable
+### {
+###     protected $table = 'shop_customers';
+###     protected $fillable = [
+###         'username',
+###         'last_name',
+###         'first_name',
+###         'gender',
+###         'email',
+###         'birthday',
+###         'avatar',
+###         'code',
+###         'company',
+###         'phone',
+###         'billing_address',
+###         'shipping_address',
+###         'city',
+###         'state',
+###         'postal_code',
+###         'country',
+###         'remember_token',
+###         'activate_code',
+###         'status',
+###         'created_at',
+###         'updated_at',
+###         'password'
+###     ];
 
-    protected $hidden = [
-        'password', 'remember_token'
-    ];
+###     protected $hidden = [
+###         'password', 'remember_token'
+###     ];
 
-    protected $dates = [
-        'birthday',
-        'created_at',
-        'updated_at'
-    ];
+###     protected $dates = [
+###         'birthday',
+###         'created_at',
+###         'updated_at'
+###     ];
 
-    protected $dateFormat = 'Y-m-d H:i:s';
-}
+###     protected $dateFormat = 'Y-m-d H:i:s';
+### }
 ## Nhận xét:
 
 <img width="1175" height="891" alt="image" src="https://github.com/user-attachments/assets/93ee7724-c56c-4283-9db5-274c7d6933e8" />
