@@ -1,4 +1,4 @@
-# Miêu tả Databbase
+
 ## Database model
  (mô hình cơ sở dữ liệu) là cách tổ chức, cấu trúc và định nghĩa dữ liệu trong hệ quản trị cơ sở dữ liệu (DBMS). Nó xác định:
 
