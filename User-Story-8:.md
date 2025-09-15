@@ -3,7 +3,15 @@
 ORM (Object-Relational Mapping) là kỹ thuật (hoặc thư viện/framework) giúp chuyển đổi dữ liệu giữa cơ sở dữ liệu quan hệ (RDBMS) và ngôn ngữ lập trình hướng đối tượng (OOP).
 
 Thay vì viết trực tiếp SQL query (INSERT, SELECT, UPDATE...), bạn làm việc với object/class trong code. ORM sẽ dịch ngầm các thao tác đó thành SQL và chạy trên database.
-## Ví dụ:
+## Thực hiện:
+### B1: key generate
+php artisan key:generate
+### B2: migrate
+php artisan migrate
+### B3: db:seed
+php artisan db:seed
+
+## Ví dụ: migrate
 ### // Validate dữ liệu nhập vào cho khách hàng
 ###         $validator = Validator::make($request->all(), [
 ###             'username'    => 'required|string|min:3|max:100|unique:shop_customers,username',
@@ -64,3 +72,5 @@ Thay vì viết trực tiếp SQL query (INSERT, SELECT, UPDATE...), bạn làm 
 
 ## Ảnh minh họa 
 <img width="1256" height="803" alt="image" src="https://github.com/user-attachments/assets/a853d0db-0d14-4a15-8480-8a324524f4c1" />
+
+
