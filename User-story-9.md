@@ -1,18 +1,30 @@
 # Restful API Request Get
-<html>
-<body>
-<!--StartFragment--><h2 data-start="227" data-end="270"> Cấu trúc RESTful API trong Laravel</h2>
-<p data-start="272" data-end="326">Một API RESTful trong Laravel thường gồm 3 phần chính:</p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Thành phần | Vai trò
--- | --
-Route (định tuyến) | Xác định URL endpoint và phương thức HTTP
-Controller | Xử lý logic (CRUD, validate, trả về JSON)
-Model & Migration | Làm việc với CSDL (ORM Eloquent)
+<h2>Cấu trúc RESTful API trong Laravel</h2>
+<p>Một API RESTful trong Laravel thường gồm 3 phần chính:</p>
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+<table border="1" cellspacing="0" cellpadding="6">
+  <thead>
+    <tr>
+      <th>Thành phần</th>
+      <th>Vai trò</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Route (định tuyến)</td>
+      <td>Xác định URL endpoint và phương thức HTTP</td>
+    </tr>
+    <tr>
+      <td>Controller</td>
+      <td>Xử lý logic (CRUD, validate, trả về JSON)</td>
+    </tr>
+    <tr>
+      <td>Model &amp; Migration</td>
+      <td>Làm việc với CSDL (ORM Eloquent)</td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## code 
 ### <?php
