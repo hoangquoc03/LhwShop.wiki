@@ -121,4 +121,4 @@ public function store(Request $request)
 
 ### demo
 
-<img width="1917" height="859" alt="image" src="https://github.com/user-attachments/assets/38bb991a-a01f-43b1-892b-f2a83fa23d86" />
+<img width="1699" height="927" alt="image" src="https://github.com/user-attachments/assets/cd5e13c0-5088-4d9d-9622-d0556b691f61" />
