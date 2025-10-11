@@ -1,4 +1,4 @@
-# Restful API Request Get
+![alt](url)# Restful API Request Get
 <h2>Cấu trúc RESTful API trong Laravel</h2>
 <p>Một API RESTful trong Laravel thường gồm 3 phần chính:</p>
 
