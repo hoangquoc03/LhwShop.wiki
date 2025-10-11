@@ -61,4 +61,4 @@ class ShopProductController extends Controller
 </code></pre>
 
 ### Demo
-<img width="1862" height="913" alt="image" src="https://github.com/user-attachments/assets/e04e8dff-0de7-49aa-8954-dbc4cd409f78" />
+<img width="1562" height="813" alt="image" src="https://github.com/user-attachments/assets/e04e8dff-0de7-49aa-8954-dbc4cd409f78" />
