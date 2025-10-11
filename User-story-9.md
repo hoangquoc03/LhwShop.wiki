@@ -48,14 +48,14 @@ class ShopProductController extends Controller
 {
     public function index(StoreProductIndexRequest $request)
     {
-        $dsShopProducts = ShopProduct::all();
+       $dsShopProducts = ShopProduct::all();
         $dsShopCategory = ShopCategory::all();
         $dsShopSupplier = ShopSupplier::all();
-
+        
         return view('backend.shop_product.index')
-            ->with('dsShopProducts', $dsShopProducts)
-            ->with('dsShopCategory', $dsShopCategory)
-            ->with('dsShopSupplier', $dsShopSupplier);
+        ->with('dsShopProducts',$dsShopProducts)
+        ->with('dsShopCategory',$dsShopCategory)
+        ->with('dsShopSupplier',$dsShopSupplier);
     }
 }
 </code></pre>
